@@ -45,10 +45,11 @@ public class ConfiguracionSeguridad {
 
 		@Bean // Definicion de quien inicia sesion
 		UserDetailsService userDetailsService(PasswordEncoder encoder) {
-			String password = encoder.encode("password"); // Contraseña hasheada
+			
+			String password = "$2a$10$gSV25m6.VwJbZHlkAVhPPOBYUC6L.KT1yTmj6m.Lyi.907qjRkLae"; // Contraseña hasheada
 			//Crea un usuario con nombre user, esa contraseña cifrada y el rol USER.
 			UserDetails user = User.withUsername("user").password(password).roles("USER").build(); 
-			String passwordAlex = encoder.encode("1234"); // Contraseña hasheada
+			String passwordAlex = "$2a$10$84gdgDoNWEnIHz0rUiQEi.gojvzJidc0v/xujKv0IOhDUgehJnZFq"; // Contraseña hasheada
 			//Crea un usuario con nombre user, esa contraseña cifrada y el rol USER.
 			UserDetails alex = User.withUsername("Alex").password(passwordAlex).roles("ADMIN").build(); 
 			return new InMemoryUserDetailsManager(user , alex); // Guarda el usuario en la memoria de la applicacion
