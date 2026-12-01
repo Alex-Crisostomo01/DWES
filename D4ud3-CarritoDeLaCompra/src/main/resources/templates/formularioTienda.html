@@ -1,0 +1,21 @@
+<form method="post">
+	
+	
+	
+	<ul>
+		
+		
+		<li th:each="entrada : ${stock}">
+			<label th:text="${entrada.key}+  ' - quedan ' + ${entrada.value} + ' uds'"></label>
+			<input type="number" th:name="${entrada.key}" th:value="${carrito[entrada.key] ?: 0}">
+			
+		</li>
+		
+		
+	</ul>
+	<p th:if="${error}" th:text="${error}"></p>	
+	<button type="submit">Actualizar Carrito</button>
+	<button type="submit" th:formaction="@{/finalizar}">Comprar Carrito</button>
+	
+	
+</form>

@@ -1,0 +1,10 @@
+
+<p th:if="${error}" th:text="${error}"></p>
+<ul>
+	
+	
+	<li th:each="entrada : ${stock}"
+	 th:text="${entrada.key} + ': ' + ${entrada.value} + 'uds'">Fruta : 0 unidades</li>
+	
+	
+</ul>

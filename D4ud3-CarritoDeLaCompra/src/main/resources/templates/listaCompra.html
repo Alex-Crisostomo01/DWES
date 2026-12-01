@@ -1,0 +1,10 @@
+<h1>Lista de la compra</h1>
+
+<ul>
+	
+	<li th:each="prod : ${carrito}" th:text="${prod.key} + ' : ' + ${prod.value} + ' uds.'"></li>
+	
+</ul>
+<button>
+	<a th:href="@{/tienda}">Volver a Tienda</a>
+</button>

@@ -1,0 +1,6 @@
+Platanos:28
+Limones:9
+Peras:10
+Maracuyas:0
+Mangos:30
+Manzanas:15
